@@ -1,0 +1,24 @@
+workflows:
+  android-release:
+    name: Android Release Build
+
+    environment:
+      java: 17
+
+    scripts:
+      - name: Get dependencies
+        script: |
+          ./gradlew dependencies
+
+      - name: Build APK
+        script: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+    artifacts:
+      - app/build/outputs/**/*.apk
+
+    publishing:
+      email:
+        recipients:
+          - your-email@example.com
