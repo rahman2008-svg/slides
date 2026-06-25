@@ -1,0 +1,6 @@
+{
+  "name": "NexSlides",
+  "description": "Offline Presentation Maker. Create, design, export, and present slides offline. Built with Room, custom canvas, PDF export, voice narration, and secure privacy lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
